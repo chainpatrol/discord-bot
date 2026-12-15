@@ -54,6 +54,19 @@ After deploy, configure the moderation project’s delete action webhook URL and
 secret, then validate with a test delivery. Track operational setup in Linear
 [ENG-5463](https://linear.app/chainpatrol/issue/ENG-5463/ops-configure-moderation-delete-action-for-discord-bot-webhook).
 
+## Local development
+
+The environment variables are in Infisical, in the `discord-bot` folder. Install the
+[Infisical CLI](https://infisical.com/docs/cli/overview), then run:
+
+```bash
+infisical login
+infisical init   # select the Infisical project that holds the discord-bot folder
+infisical run --env=dev --path=/discord-bot -- yarn dev
+```
+
+The VS Code launch configuration in `.vscode/launch.json` runs the same command.
+
 ## Contributing :raised_hands:
 
 We welcome contributions from anyone interested in enhancing the security of the
